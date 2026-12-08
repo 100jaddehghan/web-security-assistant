@@ -4,6 +4,16 @@ A desktop app for checking web security, with a Chrome and Edge extension.
 Built with Python and PyQt5. The interface supports English and Persian.
 Use it on systems you own or have permission to test.
 
+## Screenshots
+
+Scanner results and the next-step guide, using the local practice lab.
+
+![Scanner results in the desktop app](docs/screenshots/scanner.png)
+
+Request Review with a nested JSON field, coverage table and response comparisons.
+
+![SQLi request review using generated lab data](docs/screenshots/request-review.png)
+
 ## Install and start
 
 Use Python 3.10 or later. Open the repository folder and run:

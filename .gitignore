@@ -1,0 +1,35 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+
+# Local scan data, credentials and exports
+/history/
+/reports/
+/outputs/
+/work/
+*.log
+*.db
+*.sqlite*
+*.pem
+*.key
+*report*.json
+*coverage*.json
+settings*.json
+config.local.*
+*.har
+*.zip
+.DS_Store
+Thumbs.db

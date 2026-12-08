@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WSA Bridge</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<main>
+<header class="hero">
+  <img src="icons/bridge-48.png" alt="">
+  <div><span class="eyebrow">WSA / BROWSER BRIDGE</span><h1>Request Transfer</h1></div>
+</header>
+<section class="card row" aria-label="Desktop pairing">
+  <div>
+    <label for="pairing"><span class="step">01</span>Pair with desktop</label>
+    <input id="pairing" type="password" autocomplete="off" spellcheck="false" placeholder="Paste desktop pairing code">
+  </div>
+  <button id="refresh" type="button">Refresh requests</button>
+</section>
+<div class="workspace">
+  <section class="card">
+    <label for="requests"><span class="step">02</span>Select a request</label>
+    <select id="requests" size="6"></select>
+    <p>Use the target page with DevTools open, then refresh this list.</p>
+  </section>
+  <section class="card">
+    <label for="preview"><span class="step">03</span>Review the transfer</label>
+    <textarea id="preview" rows="7" readonly spellcheck="false"></textarea>
+    <p>Cookie and authorization headers are omitted. Check the URL and body for private values.</p>
+  </section>
+</div>
+<section class="card" aria-label="Send to desktop">
+  <button id="send" class="primary" type="button" disabled>Send to desktop →</button>
+  <p id="status" role="status">Select a request to preview what will be sent.</p>
+</section>
+</main>
+<script src="panel.js" type="module"></script>
+</body>
+</html>

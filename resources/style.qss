@@ -1,0 +1,187 @@
+/* ============================================================
+   style.qss
+   دارک‌تم مشکی/سبز برای «دستیار ارزیابی امنیت وب»
+   ============================================================ */
+
+QWidget {
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: "Tahoma", "Segoe UI", sans-serif;
+    font-size: 13px;
+}
+
+QMainWindow {
+    background-color: #0d1117;
+}
+
+/* ---------- منو ---------- */
+QMenuBar {
+    background-color: #161b22;
+    color: #e6edf3;
+    border-bottom: 1px solid #30363d;
+}
+QMenuBar::item {
+    padding: 6px 12px;
+    background: transparent;
+}
+QMenuBar::item:selected {
+    background-color: #21262d;
+    color: #00E676;
+}
+QMenu {
+    background-color: #161b22;
+    color: #e6edf3;
+    border: 1px solid #30363d;
+}
+QMenu::item:selected {
+    background-color: #21262d;
+    color: #00E676;
+}
+
+/* ---------- تب‌ها ---------- */
+QTabWidget::pane {
+    border: 1px solid #30363d;
+    background-color: #0d1117;
+}
+QTabBar::tab {
+    background-color: #161b22;
+    color: #8b949e;
+    padding: 8px 18px;
+    border: 1px solid #30363d;
+    border-bottom: none;
+}
+QTabBar::tab:selected {
+    background-color: #0d1117;
+    color: #00E676;
+    border-bottom: 2px solid #00E676;
+}
+QTabBar::tab:hover {
+    color: #e6edf3;
+}
+
+/* ---------- گروه‌بندی ---------- */
+QGroupBox {
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    margin-top: 12px;
+    padding-top: 10px;
+    color: #00E676;
+    font-weight: bold;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    right: 10px;
+    padding: 0 6px;
+}
+
+/* ---------- دکمه‌ها ---------- */
+QPushButton {
+    background-color: #21262d;
+    color: #e6edf3;
+    border: 1px solid #30363d;
+    border-radius: 5px;
+    padding: 6px 16px;
+}
+QPushButton:hover {
+    background-color: #30363d;
+    border-color: #00E676;
+}
+QPushButton:pressed {
+    background-color: #161b22;
+}
+QPushButton:disabled {
+    color: #555b63;
+}
+QPushButton#primaryButton {
+    background-color: #00A650;
+    color: #0d1117;
+    font-weight: bold;
+    border: none;
+}
+QPushButton#primaryButton:hover {
+    background-color: #00E676;
+}
+
+/* ---------- ورودی‌ها ---------- */
+QLineEdit, QTextEdit, QSpinBox, QDoubleSpinBox {
+    background-color: #161b22;
+    color: #e6edf3;
+    border: 1px solid #30363d;
+    border-radius: 4px;
+    padding: 4px 8px;
+    selection-background-color: #00A650;
+}
+QLineEdit:focus, QTextEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus {
+    border: 1px solid #00E676;
+}
+
+QTextEdit#logTextEdit {
+    font-family: "Consolas", "Courier New", monospace;
+    background-color: #010409;
+    border: 1px solid #21262d;
+}
+
+/* ---------- چک‌باکس / رادیو ---------- */
+QCheckBox, QRadioButton {
+    spacing: 6px;
+}
+QCheckBox::indicator, QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #30363d;
+    background-color: #161b22;
+}
+QCheckBox::indicator:checked, QRadioButton::indicator:checked {
+    background-color: #00E676;
+    border: 1px solid #00E676;
+}
+
+/* ---------- جدول‌ها ---------- */
+QTableWidget {
+    background-color: #0d1117;
+    alternate-background-color: #161b22;
+    gridline-color: #30363d;
+    border: 1px solid #30363d;
+}
+QHeaderView::section {
+    background-color: #21262d;
+    color: #00E676;
+    padding: 6px;
+    border: 1px solid #30363d;
+}
+QTableWidget::item:selected {
+    background-color: #00A650;
+    color: #0d1117;
+}
+
+/* ---------- نوار وضعیت ---------- */
+QStatusBar {
+    background-color: #161b22;
+    color: #8b949e;
+    border-top: 1px solid #30363d;
+}
+QProgressBar {
+    border: 1px solid #30363d;
+    border-radius: 4px;
+    text-align: center;
+    background-color: #161b22;
+    color: #e6edf3;
+}
+QProgressBar::chunk {
+    background-color: #00E676;
+    border-radius: 3px;
+}
+
+/* ---------- اسکرول‌بار ---------- */
+QScrollBar:vertical {
+    background: #161b22;
+    width: 12px;
+}
+QScrollBar::handle:vertical {
+    background: #30363d;
+    border-radius: 5px;
+    min-height: 20px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #00A650;
+}

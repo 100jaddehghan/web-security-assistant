@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Web Security Assistant Bridge",
+  "description": "Send a selected query, form or JSON request from DevTools to the desktop app.",
+  "version": "1.2.0",
+  "devtools_page": "devtools.html",
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "icons": {
+    "16": "icons/bridge-16.png",
+    "32": "icons/bridge-32.png",
+    "48": "icons/bridge-48.png",
+    "128": "icons/bridge-128.png"
+  },
+  "action": {
+    "default_title": "WSA Bridge",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/bridge-16.png",
+      "32": "icons/bridge-32.png",
+      "48": "icons/bridge-48.png",
+      "128": "icons/bridge-128.png"
+    }
+  }
+}
